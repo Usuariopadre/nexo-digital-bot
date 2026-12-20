@@ -2,8 +2,8 @@ name: Publicaciones Nexo Digital
 
 on:
   schedule:
-    - cron: '0 11 * * *'
-    - cron: '0 18 * * *'
+    - cron: '0 12 * * *'
+    - cron: '0 19 * * *'
   workflow_dispatch:
 
 jobs:
