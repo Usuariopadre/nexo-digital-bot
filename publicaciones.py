@@ -607,4 +607,70 @@ Inteligencia artificial, innovación, herramientas y conocimiento digital.
 
 #NexoDigital #Tecnología #IA"""
     },
+
+
+    {
+        "id": 61,
+        "texto": """🤖 PI 1: ROBOTS QUE PUEDEN COMPLETAR TAREAS DE VARIOS PASOS
+
+¿Y si un robot pudiera recibir una instrucción, entender qué objetos tiene delante y completar una tarea que requiere varias acciones?
+
+Eso es lo que busca Physical Intelligence con π₁ (Pi 1), un modelo de IA diseñado para controlar robots.
+
+A diferencia de un sistema centrado en un único movimiento, Pi 1 combina lenguaje, información visual, vídeo y movimientos del robot. La idea es conectar lo que la máquina entiende con lo que puede hacer físicamente.
+
+🔎 ¿Qué han demostrado?
+
+En vídeos y pruebas presentados por la empresa, robots controlados por el modelo realizan tareas como desempaquetar la compra, preparar comida, guardar ropa y montar componentes eléctricos.
+
+Physical Intelligence afirma haber probado el sistema con más de 300 instrucciones y más de 10.000 ensayos. También comunica que su tiempo de trabajo autónomo en determinadas tareas llegó a casi siete minutos, frente a 39 segundos en un modelo anterior.
+
+⚠️ Hay que poner estos resultados en contexto: son cifras comunicadas por la propia empresa y no significan que los robots puedan realizar cualquier tarea doméstica de forma fiable o sin supervisión.
+
+¿Por qué importa? Porque el reto de la robótica no es solo mover objetos: es combinar percepción, planificación y movimientos para completar tareas largas y adaptarse a pequeños imprevistos.
+
+La robótica está avanzando desde máquinas que ejecutan acciones aisladas hacia sistemas que intentan resolver tareas completas.
+
+📚 Fuentes:
+Reuters: https://www.reuters.com/technology/physical-intelligence-launches-new-model-after-raising-15-billion-new-round-2026-12-16/
+Investigación técnica de Physical Intelligence: https://www.pi.website/download/pi1.pdf
+
+#Robótica #InteligenciaArtificial #Innovación #NexoDigital"""
+    },
+    {
+        "id": 62,
+        "texto": """🧠 CASCADE: UNA IA QUE PUEDE APRENDER Y REUTILIZAR HABILIDADES CIENTÍFICAS
+
+La inteligencia artificial ya puede buscar información y utilizar herramientas digitales. Pero ¿qué pasaría si un agente pudiera aprender a utilizar una herramienta científica y guardar ese procedimiento para volver a usarlo?
+
+Eso es lo que investiga CASCADE, un marco de agentes de IA presentado en la revista Nature Machine Intelligence.
+
+🔬 ¿Cómo funciona?
+
+CASCADE busca que los agentes desarrollen habilidades mediante la exploración de herramientas, la escritura y ejecución de código, la reflexión sobre sus resultados y el uso de memoria.
+
+En lugar de depender únicamente de instrucciones preparadas de antemano, el sistema intenta construir procedimientos reutilizables para tareas científicas.
+
+📊 ¿Qué resultados obtuvo?
+
+Los investigadores crearon SciSkillBench, un conjunto de 116 tareas de investigación relacionadas con ciencia de materiales y química.
+
+En esas pruebas, el sistema DeepSolver, dentro del marco CASCADE y utilizando GPT-5, obtuvo un 94,5 % de éxito sin memoria. En la comparación publicada, Codex obtuvo un 85,3 % y OpenClaw un 82,8 % con la misma base de modelo.
+
+Con memoria activada, los autores también observaron que las habilidades acumuladas podían ayudar a otro modelo a resolver tareas relacionadas.
+
+⚠️ Importante: estos porcentajes corresponden a un conjunto concreto de pruebas diseñado por los investigadores. No demuestran que la IA pueda hacer ciencia de manera independiente ni garantizan esos resultados en cualquier laboratorio.
+
+🌍 ¿Por qué es interesante?
+
+La investigación científica utiliza programas, bases de datos y herramientas muy especializadas. Si los agentes consiguen aprender a utilizarlos y reutilizar procedimientos de forma fiable, podrían ayudar a los equipos científicos con tareas complejas y repetitivas.
+
+La cuestión ya no es solo si una IA puede responder una pregunta, sino si puede adquirir una habilidad, comprobar que funciona y aprovecharla en un problema posterior.
+
+📚 Fuente: Nature Machine Intelligence, publicado el 16 de diciembre de 2026.
+https://www.nature.com/articles/s42256-026-01350-5
+
+#InteligenciaArtificial #Ciencia #AgentesIA #NexoDigital"""
+    },
+
 ]
