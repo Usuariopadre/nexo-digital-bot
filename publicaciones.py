@@ -1,616 +1,474 @@
 PUBLICACIONES = [
     {
         "id": 1,
-        "texto": """🤖 INTELIGENCIA ARTIFICIAL
+        "texto": """🤖 INTELIGENCIA ARTIFICIAL: ¿CÓMO PUEDE AYUDARNOS?
 
-La IA puede ayudarte a resumir documentos, organizar información y aprender cosas nuevas.
+La inteligencia artificial se está convirtiendo en una herramienta cada vez más presente en nuestra vida cotidiana.
 
-💡 Consejo: úsala como una herramienta de apoyo, no como sustituto de tu propio criterio.
+Puede ayudarnos a resumir documentos, organizar información, traducir textos, resolver dudas y aprender conceptos nuevos.
 
-#IA #Tecnología #NexoDigital"""
+Pero hay algo importante: una IA no siempre tiene razón. Puede ofrecer respuestas incorrectas o información desactualizada, por lo que conviene comprobar los datos importantes.
+
+💡 ¿Cómo aprovecharla mejor?
+- Utilízala para comprender temas difíciles.
+- Pídele ejemplos y explicaciones.
+- Contrasta la información importante.
+- No compartas datos personales innecesarios.
+
+La IA puede facilitar muchas tareas, pero nuestro pensamiento crítico sigue siendo fundamental.
+
+📚 Fuente: UNESCO
+https://www.unesco.org/en/artificial-intelligence
+
+#IA #Tecnología #Aprendizaje #NexoDigital"""
     },
     {
         "id": 2,
-        "texto": """💻 TRUCO DIGITAL
+        "texto": """💻 TRUCO DIGITAL: CONVIERTE UN PDF EN UN DOCUMENTO EDITABLE
 
-¿Sabías que puedes convertir archivos PDF en documentos editables utilizando herramientas digitales?
+¿Alguna vez has recibido un PDF y has necesitado modificar su contenido?
 
-Esto puede ahorrarte mucho tiempo cuando trabajas con documentos.
+Existen herramientas que permiten convertir documentos PDF a formatos editables, como Word.
 
-#TrucosDigitales #Tecnología"""
+Esto resulta especialmente útil para trabajos, apuntes, formularios y documentos profesionales.
+
+🔎 Hay dos situaciones diferentes:
+- Si el PDF contiene texto seleccionable, normalmente puede convertirse directamente.
+- Si es un documento escaneado, puede necesitar OCR, una tecnología que reconoce los caracteres de una imagen y los transforma en texto.
+
+⚠️ Importante: después de convertirlo, revisa el resultado. Algunas tablas, imágenes o formatos pueden cambiar.
+
+💡 Consejo: evita subir documentos privados o confidenciales a páginas que no conozcas.
+
+📚 Fuente: Adobe Acrobat
+https://www.adobe.com/acrobat/resources/document-files/pdf-to-word.html
+
+#TrucosDigitales #PDF #Productividad #NexoDigital"""
     },
     {
         "id": 3,
-        "texto": """🚀 CURIOSIDAD TECNOLÓGICA
+        "texto": """🌐 INTERNET: LA RED QUE CONECTA EL MUNDO
 
-Internet conecta millones de dispositivos de todo el mundo y permite compartir información en cuestión de segundos.
+Internet permite que millones de dispositivos intercambien información a través de redes conectadas entre sí.
 
-Una tecnología que ha cambiado nuestra forma de vivir.
+Gracias a esta tecnología podemos realizar videollamadas, consultar información, trabajar a distancia, estudiar y utilizar servicios digitales.
 
-#Internet #Innovación"""
+Pero ¿cómo llega realmente la información de un lugar a otro?
+
+Cuando enviamos un mensaje o abrimos una página web, los datos se dividen en pequeños paquetes que viajan por distintas redes hasta alcanzar su destino.
+
+Los protocolos de comunicación permiten que los dispositivos puedan entenderse.
+
+💡 Un dato interesante: Internet y la Web no son exactamente lo mismo. Internet es la infraestructura de redes, mientras que la Web es uno de los servicios que funcionan sobre ella.
+
+La red ha transformado nuestra forma de comunicarnos y acceder al conocimiento.
+
+📚 Fuente: Internet Society
+https://www.internetsociety.org/internet/
+
+#Internet #Innovación #Tecnología #NexoDigital"""
     },
     {
         "id": 4,
-        "texto": """🧠 APRENDE SOBRE IA
+        "texto": """🧠 IA GENERATIVA: CUANDO LAS MÁQUINAS CREAN CONTENIDO
 
-La inteligencia artificial generativa puede crear textos, imágenes y otros contenidos a partir de instrucciones.
+La inteligencia artificial generativa es una tecnología capaz de producir contenido nuevo a partir de instrucciones o datos de entrada.
 
-A esas instrucciones se las conoce como prompts.
+Dependiendo de la herramienta, puede generar textos, imágenes, audio, vídeo e incluso código de programación.
 
-#InteligenciaArtificial #IA"""
+Una de las claves para utilizarla son los prompts: las instrucciones que damos al sistema.
+
+💡 ¿Cómo escribir un buen prompt?
+1. Explica claramente qué necesitas.
+2. Añade el contexto necesario.
+3. Indica el nivel de detalle que buscas.
+4. Especifica el formato de la respuesta.
+
+Por ejemplo, no es lo mismo pedir «explícame la energía solar» que solicitar «explícame cómo funciona un panel fotovoltaico con ejemplos sencillos».
+
+⚠️ Recuerda que el contenido generado puede contener errores y debe revisarse.
+
+📚 Fuente: IBM
+https://www.ibm.com/think/topics/generative-ai
+
+#InteligenciaArtificial #IA #Prompts #NexoDigital"""
     },
     {
         "id": 5,
-        "texto": """🔐 SEGURIDAD DIGITAL
+        "texto": """🔐 CIBERSEGURIDAD: ¿POR QUÉ NO DEBES REPETIR CONTRASEÑAS?
 
-Nunca utilices la misma contraseña para todas tus cuentas.
+Utilizar la misma contraseña en todas tus cuentas puede parecer cómodo, pero también supone un riesgo.
 
-Si una se ve comprometida, las demás podrían quedar expuestas.
+Si una página web sufre una filtración de datos, los ciberdelincuentes podrían intentar utilizar esa misma contraseña para acceder a otros servicios.
 
-💡 Utiliza contraseñas diferentes y activa la verificación en dos pasos.
+💡 Algunas recomendaciones:
+- Utiliza contraseñas diferentes para cada cuenta.
+- Evita datos fáciles de adivinar.
+- Activa la verificación en dos pasos.
+- Considera utilizar un gestor de contraseñas fiable.
 
-#Ciberseguridad"""
+La autenticación multifactor añade una capa adicional de protección, porque exige algo más que conocer la contraseña.
+
+🔎 La seguridad digital no depende únicamente de la tecnología: nuestros hábitos también cuentan.
+
+📚 Fuente: INCIBE
+https://www.incibe.es/ciudadania
+
+#Ciberseguridad #Privacidad #SeguridadDigital #NexoDigital"""
     },
-    {
+      {
         "id": 6,
-        "texto": """📱 TECNOLOGÍA
+        "texto": """📱 CÓDIGOS QR: PEQUEÑOS CUADRADOS CON MUCHA INFORMACIÓN
 
-Los códigos QR permiten acceder rápidamente a páginas web, menús y otros contenidos simplemente escaneándolos.
+Los códigos QR permiten acceder rápidamente a información utilizando la cámara de un móvil.
 
-Pequeños detalles que facilitan nuestro día a día.
+Se utilizan en restaurantes, entradas, publicidad, pagos y muchos otros servicios.
 
-#Tecnología #Curiosidades"""
+Pero ¿cómo funcionan?
+
+Un código QR almacena información mediante un patrón de cuadrados que puede ser interpretado por un dispositivo compatible.
+
+Su principal ventaja es que permite acceder a un enlace o contenido sin tener que escribir una dirección manualmente.
+
+⚠️ Consejo de seguridad: antes de abrir un enlace QR, comprueba que la dirección parece legítima. También pueden utilizarse para dirigir a páginas fraudulentas.
+
+📚 Fuente: DENSO WAVE
+https://www.qrcode.com/en/
+
+#Tecnología #QR #Innovación #NexoDigital"""
     },
     {
         "id": 7,
-        "texto": """🤖 HERRAMIENTAS DE IA
+        "texto": """🤖 ASISTENTES DE IA: MUCHO MÁS QUE RESPONDER PREGUNTAS
 
-Existen asistentes de inteligencia artificial que pueden ayudarte a estudiar, resolver dudas y estructurar ideas.
+Los asistentes de inteligencia artificial pueden ayudar a estudiar, organizar tareas, resumir información y desarrollar ideas.
 
-La clave está en saber formular buenas preguntas.
+Algunos permiten trabajar con documentos, analizar imágenes o utilizar herramientas digitales.
 
-#HerramientasIA #Aprendizaje"""
+Sin embargo, para obtener resultados útiles es importante explicar bien lo que necesitamos.
+
+💡 Prueba a pedirle a una IA que:
+- Explique un concepto con palabras sencillas.
+- Prepare un esquema de estudio.
+- Compare dos tecnologías.
+- Te proponga ejemplos prácticos.
+
+La clave está en utilizarla como apoyo y revisar siempre sus respuestas.
+
+La inteligencia artificial puede facilitar el aprendizaje, pero comprender lo que estudiamos sigue siendo responsabilidad nuestra.
+
+📚 Fuente: UNESCO
+https://www.unesco.org/en/digital-education/artificial-intelligence
+
+#IA #Educación #HerramientasDigitales #NexoDigital"""
     },
     {
         "id": 8,
-        "texto": """🌐 CURIOSIDAD
+        "texto": """☁️ LA NUBE: ¿DÓNDE SE GUARDAN REALMENTE TUS ARCHIVOS?
 
-La nube no es un lugar físico en el cielo.
+Cuando guardamos fotografías o documentos en la nube, estos no desaparecen en Internet.
 
-Es una red de servidores que permite almacenar y utilizar información a través de Internet.
+Normalmente se almacenan en servidores ubicados en centros de datos, que permiten acceder a la información mediante una conexión de red.
 
-#Tecnología #Internet"""
+Servicios de almacenamiento en la nube facilitan consultar archivos desde diferentes dispositivos.
+
+💡 Algunas ventajas:
+- Acceder a documentos desde distintos lugares.
+- Compartir archivos con otras personas.
+- Sincronizar información entre dispositivos.
+- Mantener copias adicionales de determinados documentos.
+
+⚠️ La nube tampoco sustituye todas las copias de seguridad. Es importante proteger la cuenta y conservar los archivos importantes.
+
+📚 Fuente: Microsoft Azure
+https://azure.microsoft.com/en-us/resources/cloud-computing-dictionary/what-is-the-cloud
+
+#Nube #Internet #Tecnología #NexoDigital"""
     },
     {
         "id": 9,
-        "texto": """⚡ INNOVACIÓN
+        "texto": """⚡ ILUMINACIÓN LED: TECNOLOGÍA PARA CONSUMIR MENOS ENERGÍA
 
-La tecnología LED permite iluminar espacios utilizando menos electricidad que muchas tecnologías de iluminación tradicionales.
+La iluminación LED ha transformado la forma en que iluminamos viviendas, comercios y espacios públicos.
 
-La eficiencia también es innovación.
+Los LED producen luz mediante semiconductores y, en general, necesitan menos electricidad que las bombillas incandescentes tradicionales para generar una iluminación equivalente.
 
-#EficienciaEnergética #Tecnología"""
+También suelen tener una vida útil más larga.
+
+💡 ¿Por qué son interesantes?
+- Reducen el consumo eléctrico.
+- Generan menos calor que las bombillas incandescentes.
+- Permiten diferentes tonalidades e intensidades.
+- Pueden integrarse en sistemas de iluminación inteligente.
+
+La eficiencia real depende de la calidad del producto, su uso y la instalación.
+
+Una tecnología relativamente sencilla puede contribuir al ahorro energético.
+
+📚 Fuente: Departamento de Energía de Estados Unidos
+https://www.energy.gov/energysaver/led-lighting
+
+#EficienciaEnergética #LED #Innovación #NexoDigital"""
     },
     {
         "id": 10,
-        "texto": """💡 CONSEJO DIGITAL
+        "texto": """💡 ANTES DE INSTALAR UNA APP, REVISA ESTO
 
-Antes de instalar una aplicación, revisa quién la desarrolla, sus valoraciones y los permisos que solicita.
+Las aplicaciones móviles pueden ofrecer herramientas muy útiles, pero no todas necesitan los mismos permisos.
 
-Tu privacidad también importa.
+Algunas solicitan acceso a la cámara, ubicación, micrófono, contactos o archivos del dispositivo.
 
-#Privacidad #SeguridadDigital"""
+🔎 Antes de instalar una aplicación:
+1. Comprueba quién es el desarrollador.
+2. Lee las valoraciones con sentido crítico.
+3. Revisa los permisos que solicita.
+4. Descárgala desde tiendas oficiales.
+5. Comprueba si realmente necesitas todos sus accesos.
+
+Por ejemplo, una aplicación de linterna normalmente no necesita conocer tus contactos.
+
+Tu privacidad también depende de las decisiones que tomas al utilizar la tecnología.
+
+📚 Fuente: INCIBE
+https://www.incibe.es/ciudadania
+
+#Privacidad #Aplicaciones #SeguridadDigital #NexoDigital"""
     },
-    {
+       {
         "id": 11,
-        "texto": """🖥️ ¿QUÉ ES EL SOFTWARE?
+        "texto": """🖥️ SOFTWARE: EL CEREBRO DE NUESTROS DISPOSITIVOS
 
-El software es el conjunto de programas e instrucciones que permiten que un dispositivo realice diferentes tareas.
+Cuando utilizamos un ordenador, un móvil o una tablet, interactuamos con programas que hacen posible realizar diferentes tareas.
 
-Sin software, un ordenador no podría funcionar como lo conocemos.
+Ese conjunto de programas e instrucciones recibe el nombre de software.
 
-#Informática #Tecnología"""
+Existen diferentes tipos:
+- Software de sistema: permite que funcione el dispositivo.
+- Software de aplicación: permite realizar tareas concretas.
+- Software de programación: sirve para desarrollar otros programas.
+
+Por ejemplo, Windows es un sistema operativo, mientras que un navegador permite visitar páginas web.
+
+💡 El hardware representa los componentes físicos y el software las instrucciones que los hacen funcionar conjuntamente.
+
+📚 Fuente: IBM
+https://www.ibm.com/think/topics/software
+
+#Software #Informática #Tecnología #NexoDigital"""
     },
     {
         "id": 12,
-        "texto": """📸 TECNOLOGÍA EN TU BOLSILLO
+        "texto": """📸 LA CÁMARA DE TU MÓVIL: MUCHA TECNOLOGÍA EN POCO ESPACIO
 
-Las cámaras de los teléfonos actuales combinan sensores, ópticas y procesamiento digital para mejorar las fotografías.
+Las cámaras de los teléfonos actuales combinan diferentes tecnologías para conseguir fotografías cada vez más detalladas.
 
-¡Tu móvil es mucho más complejo de lo que parece!
+No dependen únicamente de los megapíxeles. También influyen el tamaño del sensor, la óptica, la estabilización y el procesamiento de imagen.
 
-#Tecnología #Innovación"""
+🤖 ¿Qué papel tiene la inteligencia artificial?
+
+Algunos móviles utilizan algoritmos para reducir el ruido, mejorar la exposición, reconocer escenas y combinar varias capturas.
+
+Por eso, dos teléfonos con una cantidad similar de megapíxeles pueden obtener resultados muy diferentes.
+
+💡 La fotografía móvil es un buen ejemplo de cómo la óptica, la electrónica y el software trabajan juntos.
+
+#Fotografía #Tecnología #Innovación #NexoDigital"""
     },
     {
         "id": 13,
-        "texto": """🤖 PROMPTS INTELIGENTES
+        "texto": """🤖 CÓMO ESCRIBIR MEJORES PROMPTS PARA UNA IA
 
-Un buen prompt debe explicar qué necesitas, aportar contexto y especificar el formato de respuesta.
+Un prompt es la instrucción que proporcionamos a una herramienta de inteligencia artificial para indicarle qué queremos conseguir.
 
-Cuanto más clara sea la instrucción, más útil puede ser el resultado.
+La calidad de la respuesta puede mejorar cuando aportamos información clara y suficiente.
 
-#IA #Prompts"""
+💡 Una estructura sencilla para crear un buen prompt:
+
+1. Objetivo: explica qué necesitas.
+2. Contexto: aporta información relevante.
+3. Formato: indica cómo quieres recibir la respuesta.
+4. Detalles: establece el nivel de profundidad.
+
+Ejemplo:
+
+En lugar de escribir «explícame la robótica», puedes pedir «explícame qué es un robot industrial, cómo funciona y dame tres ejemplos de uso».
+
+La IA no siempre entenderá perfectamente lo que buscamos, así que también podemos mejorar la instrucción después de ver su primera respuesta.
+
+📚 Fuente: Google Cloud
+https://cloud.google.com/discover/what-is-a-prompt
+
+#IA #Prompts #InteligenciaArtificial #NexoDigital"""
     },
     {
         "id": 14,
-        "texto": """🔋 CURIOSIDAD TECNOLÓGICA
+        "texto": """🔋 BATERÍAS DE ION-LITIO: LA ENERGÍA QUE LLEVAMOS ENCIMA
 
-Las baterías de ion-litio están presentes en muchos teléfonos, ordenadores y vehículos eléctricos.
+Las baterías de ion-litio están presentes en teléfonos móviles, ordenadores portátiles, herramientas y vehículos eléctricos.
 
-Su capacidad para almacenar energía ha transformado la tecnología portátil.
+Su importancia se debe a su capacidad para almacenar bastante energía en relación con su peso.
 
-#Baterías #Innovación"""
+🔎 ¿Cómo funcionan?
+
+Durante la descarga, los iones de litio se desplazan entre dos electrodos a través de un electrolito, mientras los electrones circulan por el circuito externo y proporcionan energía al dispositivo.
+
+Durante la carga, el proceso se invierte.
+
+⚡ Esta tecnología ha sido fundamental para el desarrollo de dispositivos portátiles y la movilidad eléctrica.
+
+Sin embargo, también plantea retos relacionados con el reciclaje, la extracción de materiales y la seguridad.
+
+📚 Fuente: Nobel Prize
+https://www.nobelprize.org/prizes/chemistry/2019/press-release/
+
+#Baterías #Energía #Innovación #NexoDigital"""
     },
     {
         "id": 15,
-        "texto": """🌍 TECNOLOGÍA Y MEDIO AMBIENTE
+        "texto": """🌍 EDIFICIOS INTELIGENTES: CUANDO LA TECNOLOGÍA AYUDA A AHORRAR ENERGÍA
 
-Los sensores inteligentes pueden ayudar a controlar el consumo energético de edificios.
+Los edificios pueden incorporar sensores y sistemas de control para gestionar mejor la electricidad, la climatización y la iluminación.
 
-Medir mejor permite detectar oportunidades de ahorro.
+Por ejemplo, un sensor de presencia puede ayudar a regular la iluminación cuando una estancia no está ocupada.
 
-#Sostenibilidad #Tecnología"""
+También existen sistemas que miden temperaturas, humedad y consumos para detectar posibles ineficiencias.
+
+💡 ¿Qué ventajas ofrecen?
+- Mejor control del consumo.
+- Mayor comodidad para los usuarios.
+- Detección de funcionamientos anormales.
+- Posibilidad de optimizar instalaciones.
+
+La tecnología por sí sola no garantiza el ahorro: es necesario diseñar, configurar y mantener correctamente los sistemas.
+
+La eficiencia energética también depende de medir y comprender cómo funciona un edificio.
+
+📚 Fuente: Comisión Europea
+https://energy.ec.europa.eu/topics/energy-efficiency/energy-efficient-buildings_en
+
+#EficienciaEnergética #EdificiosInteligentes #Sostenibilidad #NexoDigital"""
     },
-    {
+      {
         "id": 16,
-        "texto": """💻 ATAJO ÚTIL
+        "texto": """💻 TRUCO DE WINDOWS: BLOQUEA TU ORDENADOR EN UN SEGUNDO
 
-En Windows, pulsa Windows + L para bloquear rápidamente tu ordenador.
+¿Tienes que levantarte de tu ordenador y quieres proteger lo que estás haciendo?
 
-Un gesto sencillo que ayuda a proteger tu privacidad.
+Windows incluye un atajo muy sencillo:
 
-#Windows #TrucosDigitales"""
+⌨️ Pulsa Windows + L.
+
+La pantalla se bloqueará inmediatamente y será necesario iniciar sesión de nuevo para acceder al escritorio.
+
+🔐 ¿Por qué es útil?
+- Protege tus documentos cuando te ausentas.
+- Evita que otras personas utilicen tu sesión.
+- Ayuda a mantener la privacidad en lugares compartidos.
+
+Es especialmente recomendable en centros de estudio, oficinas y ordenadores de uso común.
+
+Pequeños hábitos pueden mejorar mucho nuestra seguridad digital.
+
+📚 Fuente: Microsoft
+https://support.microsoft.com/windows/keyboard-shortcuts-in-windows
+
+#Windows #TrucosDigitales #Seguridad #NexoDigital"""
     },
     {
         "id": 17,
-        "texto": """🧠 ¿QUÉ ES EL MACHINE LEARNING?
+        "texto": """🧠 MACHINE LEARNING: CUANDO UNA IA APRENDE DE LOS DATOS
 
-Es una rama de la inteligencia artificial que permite a los sistemas identificar patrones y aprender a partir de datos.
+El aprendizaje automático, conocido como Machine Learning, es una rama de la inteligencia artificial que permite a los sistemas identificar patrones a partir de datos.
 
-Se utiliza en muchas aplicaciones que usamos diariamente.
+En lugar de programar manualmente cada posible respuesta, se entrena un modelo utilizando ejemplos.
 
-#MachineLearning #IA"""
+🔎 ¿Dónde se utiliza?
+- En sistemas que recomiendan películas y música.
+- En la detección de operaciones bancarias sospechosas.
+- En el reconocimiento de imágenes.
+- En determinados sistemas de predicción.
+
+Por ejemplo, un modelo puede analizar miles de imágenes de animales y aprender a distinguir características que ayudan a clasificarlos.
+
+⚠️ Los resultados dependen de la calidad de los datos y del entrenamiento. Un modelo también puede cometer errores o reproducir sesgos.
+
+📚 Fuente: IBM
+https://www.ibm.com/think/topics/machine-learning
+
+#MachineLearning #IA #Tecnología #NexoDigital"""
     },
     {
         "id": 18,
-        "texto": """📡 ¿QUÉ ES EL BLUETOOTH?
+        "texto": """📡 BLUETOOTH: CÓMO SE CONECTAN TUS DISPOSITIVOS SIN CABLES
 
-Es una tecnología inalámbrica que permite conectar dispositivos cercanos, como auriculares, teclados y teléfonos.
+Auriculares, teclados, relojes inteligentes y altavoces utilizan Bluetooth para comunicarse de forma inalámbrica.
 
-Sin necesidad de cables.
+Esta tecnología permite intercambiar información entre dispositivos cercanos mediante ondas de radio.
 
-#Bluetooth #Tecnología"""
+🔎 ¿Qué la hace interesante?
+- Evita utilizar cables para muchas conexiones.
+- Consume relativamente poca energía en sus modalidades de bajo consumo.
+- Permite conectar diferentes tipos de dispositivos.
+- Está presente en numerosos productos cotidianos.
+
+Bluetooth utiliza la banda de 2,4 GHz, que comparte con otras tecnologías inalámbricas.
+
+💡 Un ejemplo muy habitual es conectar unos auriculares al móvil para escuchar música o realizar llamadas.
+
+📚 Fuente: Bluetooth SIG
+https://www.bluetooth.com/learn-about-bluetooth/tech-overview/
+
+#Bluetooth #Tecnología #Innovación #NexoDigital"""
     },
     {
         "id": 19,
-        "texto": """🔐 CONSEJO DE SEGURIDAD
+        "texto": """🔐 PHISHING: CUIDADO CON LOS MENSAJES QUE PARECEN REALES
 
-Desconfía de mensajes que te presionan para pulsar un enlace o facilitar datos personales.
+El phishing es una técnica de fraude digital en la que alguien intenta hacerse pasar por una empresa, entidad o persona de confianza para conseguir información.
 
-Podrían ser intentos de phishing.
+Puede llegar mediante correos electrónicos, mensajes de texto o aplicaciones de mensajería.
 
-Comprueba siempre quién te escribe.
+🚨 Algunas señales de alerta:
+- Mensajes que generan urgencia.
+- Enlaces con direcciones extrañas.
+- Solicitudes inesperadas de contraseñas.
+- Premios o avisos que parecen demasiado buenos para ser verdad.
 
-#Ciberseguridad #Privacidad"""
+💡 ¿Qué puedes hacer?
+No pulses enlaces sospechosos, comprueba la dirección del remitente y accede a tus cuentas desde las aplicaciones o páginas oficiales.
+
+Recuerda: una apariencia profesional no garantiza que un mensaje sea legítimo.
+
+📚 Fuente: INCIBE
+https://www.incibe.es/ciudadania/tematicas/ingenieria-social
+
+#Ciberseguridad #Phishing #Privacidad #NexoDigital"""
     },
     {
         "id": 20,
-        "texto": """🚗 FUTURO TECNOLÓGICO
+        "texto": """🚗 VEHÍCULOS ELÉCTRICOS: ASÍ ESTÁ CAMBIANDO EL TRANSPORTE
 
-Los vehículos eléctricos utilizan motores eléctricos y baterías para desplazarse.
+Los vehículos eléctricos utilizan uno o varios motores eléctricos para desplazarse y almacenan energía en baterías recargables.
 
-La innovación está transformando el sector del transporte.
+A diferencia de los vehículos convencionales de gasolina o diésel, no necesitan quemar combustible dentro de un motor de combustión para generar movimiento.
 
-#MovilidadEléctrica #Innovación"""
+⚡ ¿Qué ventajas pueden ofrecer?
+- No producen emisiones por el tubo de escape.
+- Pueden recuperar parte de la energía durante la frenada.
+- Su motor eléctrico puede ser muy eficiente.
+- Pueden reducir el ruido durante la circulación.
+
+Sin embargo, también existen retos: infraestructura de recarga, fabricación de baterías, disponibilidad de materiales y origen de la electricidad utilizada.
+
+🌍 La movilidad eléctrica es una de las tecnologías que están transformando el sector del transporte.
+
+📚 Fuente: Agencia Internacional de la Energía
+https://www.iea.org/energy-system/transport/electric-vehicles
+
+#MovilidadEléctrica #Energía #Innovación #NexoDigital"""
     },
     {
         "id": 21,
-        "texto": """☁️ ALMACENAMIENTO EN LA NUBE
-
-Guardar archivos en la nube permite acceder a ellos desde distintos dispositivos.
-
-Recuerda proteger tu cuenta y conservar copias de seguridad importantes.
-
-#Tecnología #Nube"""
-    },
-    {
-        "id": 22,
-        "texto": """🤖 IA Y EDUCACIÓN
-
-La inteligencia artificial puede ayudarte a entender conceptos difíciles mediante explicaciones adaptadas a diferentes niveles.
-
-Aprender sigue dependiendo de ti.
-
-#Educación #InteligenciaArtificial"""
-    },
-    {
-        "id": 23,
-        "texto": """🌐 ¿QUÉ ES UNA VPN?
-
-Una VPN crea una conexión protegida entre tu dispositivo y un servidor VPN.
-
-Puede aportar privacidad en determinadas conexiones, aunque no garantiza anonimato absoluto.
-
-#Privacidad #Internet"""
-    },
-    {
-        "id": 24,
-        "texto": """💡 DATO TECNOLÓGICO
-
-Los centros de datos almacenan y procesan enormes cantidades de información.
-
-Son una parte fundamental de los servicios digitales actuales.
-
-#CentrosDeDatos #Tecnología"""
-    },
-    {
-        "id": 25,
-        "texto": """📲 APLICACIONES ÚTILES
-
-Las aplicaciones de autenticación permiten generar códigos de verificación para proteger tus cuentas.
-
-Son una alternativa útil a depender únicamente de una contraseña.
-
-#SeguridadDigital"""
-    },
-    {
-        "id": 26,
-        "texto": """🖥️ ¿QUÉ ES UN SISTEMA OPERATIVO?
-
-Es el software principal que administra los recursos de un dispositivo.
-
-Windows, Android, Linux y macOS son algunos ejemplos.
-
-#Informática #Tecnología"""
-    },
-    {
-        "id": 27,
-        "texto": """⚡ EFICIENCIA ENERGÉTICA
-
-Apagar los dispositivos que no necesitas y evitar consumos innecesarios ayuda a reducir el gasto energético.
-
-La tecnología también puede ayudarnos a consumir mejor.
-
-#Energía #Sostenibilidad"""
-    },
-    {
-        "id": 28,
-        "texto": """🎨 IA CREATIVA
-
-Algunas herramientas de inteligencia artificial permiten generar imágenes a partir de descripciones escritas.
-
-Puedes experimentar con estilos, ideas y composiciones.
-
-#Creatividad #IA"""
-    },
-    {
-        "id": 29,
-        "texto": """📶 ¿QUÉ ES EL WIFI?
-
-Wi-Fi permite conectar dispositivos a una red mediante ondas de radio.
-
-Es una de las tecnologías inalámbricas más utilizadas en hogares y empresas.
-
-#WiFi #Tecnología"""
-    },
-    {
-        "id": 30,
-        "texto": """🔎 CONSEJO DIGITAL
-
-Cuando busques información importante, compara varias fuentes y comprueba la fecha de publicación.
-
-No todo lo que aparece en Internet es correcto.
-
-#Internet #PensamientoCrítico"""
-    },
-    {
-        "id": 31,
-        "texto": """🤖 IA EN LA VIDA DIARIA
-
-Los sistemas de recomendación utilizan datos y algoritmos para sugerir películas, música o productos.
-
-La inteligencia artificial está presente en más lugares de los que imaginamos.
-
-#IA #Tecnología"""
-    },
-    {
-        "id": 32,
-        "texto": """💾 ¿QUÉ ES UN SSD?
-
-Un SSD es una unidad de almacenamiento que utiliza memoria flash para guardar información.
-
-Generalmente ofrece velocidades superiores a los discos duros tradicionales.
-
-#Hardware #Informática"""
-    },
-    {
-        "id": 33,
-        "texto": """🔌 USB-C
-
-USB-C es un tipo de conector que puede utilizarse para transferir datos, conectar dispositivos y suministrar energía.
-
-Su versatilidad lo ha convertido en un estándar muy extendido.
-
-#Tecnología #USB"""
-    },
-    {
-        "id": 34,
-        "texto": """🌍 CIUDADES INTELIGENTES
-
-Los sensores pueden ayudar a gestionar el tráfico, el alumbrado y determinados servicios urbanos.
-
-La tecnología también transforma nuestras ciudades.
-
-#SmartCities #Innovación"""
-    },
-    {
-        "id": 35,
-        "texto": """📚 APRENDE ALGO NUEVO
-
-La programación consiste en dar instrucciones a un ordenador para que realice determinadas tareas.
-
-Puedes empezar aprendiendo conceptos básicos sin tener experiencia previa.
-
-#Programación #Aprendizaje"""
-    },
-    {
-        "id": 36,
-        "texto": """🔐 PRIVACIDAD DIGITAL
-
-Revisa periódicamente qué aplicaciones tienen acceso a tu ubicación, cámara y micrófono.
-
-Conceder únicamente los permisos necesarios es una buena práctica.
-
-#Privacidad #Seguridad"""
-    },
-    {
-        "id": 37,
-        "texto": """🛰️ TECNOLOGÍA ESPACIAL
-
-Los satélites permiten realizar tareas como observar la Tierra, estudiar el clima y facilitar comunicaciones.
-
-La tecnología espacial también tiene aplicaciones cotidianas.
-
-#Espacio #Tecnología"""
-    },
-    {
-        "id": 38,
-        "texto": """🤖 ¿QUÉ ES UN CHATBOT?
-
-Es un programa diseñado para mantener conversaciones con personas.
-
-Algunos utilizan inteligencia artificial para interpretar preguntas y generar respuestas.
-
-#Chatbots #IA"""
-    },
-    {
-        "id": 39,
-        "texto": """⚙️ AUTOMATIZACIÓN
-
-Automatizar una tarea significa conseguir que un sistema la realice siguiendo unas instrucciones.
-
-Puede ahorrar tiempo en trabajos repetitivos.
-
-#Automatización #Tecnología"""
-    },
-    {
-        "id": 40,
-        "texto": """📱 NFC
-
-La tecnología NFC permite intercambiar información entre dispositivos que se encuentran muy cerca.
-
-Se utiliza, entre otras cosas, en pagos sin contacto y sistemas de identificación.
-
-#NFC #Innovación"""
-    },
-    {
-        "id": 41,
-        "texto": """🧠 ¿QUÉ ES UN ALGORITMO?
-
-Es un conjunto ordenado de instrucciones para resolver un problema o realizar una tarea.
-
-Los algoritmos son fundamentales en la informática.
-
-#Programación #Informática"""
-    },
-    {
-        "id": 42,
-        "texto": """🌱 TECNOLOGÍA SOSTENIBLE
-
-Los sistemas de monitorización energética permiten conocer cuánto consume una instalación.
-
-Con esa información es más fácil identificar posibles mejoras.
-
-#Sostenibilidad #Energía"""
-    },
-    {
-        "id": 43,
-        "texto": """💻 TRUCO DE WINDOWS
-
-Pulsa Ctrl + Shift + Esc para abrir directamente el Administrador de tareas.
-
-Una forma rápida de consultar los procesos del ordenador.
-
-#Windows #Trucos"""
-    },
-    {
-        "id": 44,
-        "texto": """🤖 IA Y TRADUCCIÓN
-
-Los sistemas modernos de traducción automática utilizan modelos de inteligencia artificial para interpretar y traducir textos.
-
-Aun así, conviene revisar los resultados en documentos importantes.
-
-#IA #Idiomas"""
-    },
-    {
-        "id": 45,
-        "texto": """🔋 ¿QUÉ ES UNA POWER BANK?
-
-Es una batería portátil que permite recargar dispositivos electrónicos cuando no tienes un enchufe cerca.
-
-Una solución práctica para viajar.
-
-#Tecnología #Gadgets"""
-    },
-    {
-        "id": 46,
-        "texto": """🌐 ¿QUÉ ES EL DNS?
-
-El DNS ayuda a traducir nombres de dominio, como los de las páginas web, en direcciones IP que utilizan los sistemas de Internet.
-
-Es una pieza esencial de la navegación web.
-
-#Internet #Informática"""
-    },
-    {
-        "id": 47,
-        "texto": """🎧 CANCELACIÓN DE RUIDO
-
-Algunos auriculares utilizan micrófonos y procesamiento electrónico para reducir determinados sonidos del entorno.
-
-Una aplicación interesante de la tecnología de audio.
-
-#Innovación #Audio"""
-    },
-    {
-        "id": 48,
-        "texto": """📊 BIG DATA
-
-El término Big Data hace referencia al análisis de conjuntos de datos muy grandes o complejos.
-
-Su estudio permite encontrar patrones y obtener información útil.
-
-#BigData #Tecnología"""
-    },
-    {
-        "id": 49,
-        "texto": """🛡️ COPIAS DE SEGURIDAD
-
-Una copia de seguridad permite recuperar archivos si se pierden o dejan de estar disponibles.
-
-Guarda copias de tus documentos importantes en un lugar seguro.
-
-#SeguridadDigital #Consejos"""
-    },
-    {
-        "id": 50,
-        "texto": """🚀 REALIDAD VIRTUAL
-
-La realidad virtual crea entornos digitales inmersivos que pueden explorarse mediante dispositivos especiales.
-
-Se utiliza en videojuegos, formación y simulaciones.
-
-#RealidadVirtual #Innovación"""
-    },
-    {
-        "id": 51,
-        "texto": """📷 REALIDAD AUMENTADA
-
-La realidad aumentada incorpora elementos digitales sobre la imagen del mundo real.
-
-Puede utilizarse para aprender, jugar o visualizar productos.
-
-#RealidadAumentada #Tecnología"""
-    },
-    {
-        "id": 52,
-        "texto": """🧩 INTERNET DE LAS COSAS
-
-El Internet de las Cosas conecta objetos cotidianos a redes para intercambiar información.
-
-Algunos ejemplos son sensores, termostatos y dispositivos domésticos inteligentes.
-
-#IoT #Innovación"""
-    },
-    {
-        "id": 53,
-        "texto": """💡 CONSEJO PARA ESTUDIAR
-
-Divide los temas complicados en pequeñas partes y utiliza ejemplos para comprenderlos.
-
-Las herramientas digitales pueden ayudarte a organizar el aprendizaje.
-
-#Productividad #Educación"""
-    },
-    {
-        "id": 54,
-        "texto": """🖥️ HARDWARE Y SOFTWARE
-
-El hardware son los componentes físicos de un dispositivo.
-
-El software son los programas que permiten utilizarlos.
-
-Ambos trabajan juntos para que funcione un ordenador.
-
-#Informática #Tecnología"""
-    },
-    {
-        "id": 55,
-        "texto": """🌞 ENERGÍA SOLAR
-
-Los paneles fotovoltaicos convierten la radiación solar en electricidad mediante células solares.
-
-Una tecnología fundamental en la transición energética.
-
-#EnergíaSolar #Innovación"""
-    },
-    {
-        "id": 56,
-        "texto": """🔍 CÓMO DETECTAR INFORMACIÓN FALSA
-
-Comprueba quién publica la información, busca la fuente original y contrasta los datos.
-
-Compartir con responsabilidad también forma parte de la seguridad digital.
-
-#Internet #Información"""
-    },
-    {
-        "id": 57,
-        "texto": """🤖 IA Y PRODUCTIVIDAD
-
-Puedes utilizar asistentes de IA para crear esquemas, organizar tareas y preparar borradores.
-
-Revisa siempre la información antes de utilizarla.
-
-#Productividad #InteligenciaArtificial"""
-    },
-    {
-        "id": 58,
-        "texto": """📡 5G
-
-La tecnología 5G es una generación de redes móviles diseñada para mejorar la conectividad y permitir nuevos servicios digitales.
-
-Su desarrollo abre nuevas posibilidades tecnológicas.
-
-#5G #Telecomunicaciones"""
-    },
-    {
-        "id": 59,
-        "texto": """⚙️ TECNOLOGÍA DEL FUTURO
-
-La robótica combina mecánica, electrónica y programación para diseñar máquinas capaces de realizar tareas.
-
-Sus aplicaciones abarcan numerosos sectores.
-
-#Robótica #Innovación"""
-    },
-    {
-        "id": 60,
-        "texto": """💙 GRACIAS POR FORMAR PARTE DE NEXO DIGITAL
-
-La tecnología avanza constantemente y aquí queremos descubrirla contigo.
-
-Inteligencia artificial, innovación, herramientas y conocimiento digital.
-
-🚀 El futuro también se aprende.
-
-#NexoDigital #Tecnología #IA"""
-    },
-
-
-    {
-        "id": 61,
         "texto": """🤖 PI 1: ROBOTS QUE PUEDEN COMPLETAR TAREAS DE VARIOS PASOS
 
 ¿Y si un robot pudiera recibir una instrucción, entender qué objetos tiene delante y completar una tarea que requiere varias acciones?
@@ -638,7 +496,7 @@ Investigación técnica de Physical Intelligence: https://www.pi.website/downloa
 #Robótica #InteligenciaArtificial #Innovación #NexoDigital"""
     },
     {
-        "id": 62,
+        "id": 22,
         "texto": """🧠 CASCADE: UNA IA QUE PUEDE APRENDER Y REUTILIZAR HABILIDADES CIENTÍFICAS
 
 La inteligencia artificial ya puede buscar información y utilizar herramientas digitales. Pero ¿qué pasaría si un agente pudiera aprender a utilizar una herramienta científica y guardar ese procedimiento para volver a usarlo?
